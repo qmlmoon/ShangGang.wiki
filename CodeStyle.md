@@ -1,12 +1,12 @@
  
 # Java
-## General Provisions
-- Indentation should be tabs. 
-- No extra spaces at the end of lines.
+## 缩进
+- 缩进统一使用tab， 长度相当于4个空格。 
+- 行尾不要有多余空格。
 
-## Naming
+## 命名
 
-Naming should be as descriptive as possible. The only exception is the indexing variable in a loop. That can be shortened to a single letter starting from i.
+命名尽量有意义，循环语句中的循环变量除外。
 
 - variableNamesLikeThis
 - functionNamesLikeThis
@@ -14,16 +14,17 @@ Naming should be as descriptive as possible. The only exception is the indexing 
 - methodNamesLikeThis
 - STATIC_CONSTANTS_LIKE_THIS
 
-## Statement
+## 语句
 
-Add one space after each operand and operator.
+运算符和运算位之间添加空格。
 
     int a = 1;
     int b = 1;
     a = a + b;
 
 ## Blocks
-All statements after if, for, while, do, … must always be encapsulated in a block with curly braces, even if the block contains one statement.
+所有 if, for, while, do, ... 语句之后必须添加花括号（即使只有一条语句）。 
+左花括号前加空格，不另起一行，右花括号必须另起一行。
 
 
     for (...) {
@@ -31,10 +32,10 @@ All statements after if, for, while, do, … must always be encapsulated in a bl
     }  
      
 ## Imports
-  - Do not use wildcard("*") imports. 
-  - Remove unused imports.
+  - 不要使用 `import java.util.*;`, 需要使用什么库就引用什么库。 
+  - 删除所有不需要引用的库。
 
-## Comments
+## 注释
 class comments:
 
     /**
@@ -59,7 +60,17 @@ inline comments:
 
 
 # JavaScript
-## Semicolon
+基本类似Java
 
-Semicolon should be always placed.
+## 分号
 
+所有语句结尾添加分号。
+
+# HTML
+## 缩进
+为每个块级元素或表格元素标签新起一行，并且对每个子元素进行缩进
+
+    <table>
+        <tbody>
+        </tbody>
+    </table>
